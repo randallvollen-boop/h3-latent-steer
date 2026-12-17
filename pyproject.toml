@@ -1,0 +1,8 @@
+[project]
+name = "h3-latent-steer"
+description = "Experimental, training-free motion transfer for MiniMax H3 in ComfyUI: a donor clip's latent guides the first sampling steps in the early transformer blocks only, so a new character follows the donor's movement without its look."
+version = "0.1.0"
+license = { text = "GPL-3.0" }
+
+[tool.comfy]
+DisplayName = "H3 Latent Steer (experimental)"
